@@ -1,0 +1,16 @@
+# Sanal ortam ve önbellek
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Eğitilmiş modeller (toplam ~750 MB, GitHub için çok büyük)
+# src/run_all.py ile yeniden üretilebilir.
+models/
+
+# Veri seti (Hugging Face'ten src/download_data.py ile indirilir)
+data/
+
+# Çalışma kayıtları
+outputs/*.log

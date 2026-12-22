@@ -1,0 +1,37 @@
+{
+  "LojistikRegresyon": {
+    "accuracy": 0.8627,
+    "f1_macro": 0.8618,
+    "precision_macro": 0.8617,
+    "recall_macro": 0.8627,
+    "report": "              precision    recall  f1-score   support\n\n     Olumsuz       0.83      0.82      0.82      1600\n        Nötr       0.91      0.95      0.93      1599\n      Olumlu       0.85      0.81      0.83      1599\n\n    accuracy                           0.86      4798\n   macro avg       0.86      0.86      0.86      4798\nweighted avg       0.86      0.86      0.86      4798\n"
+  },
+  "RandomForest": {
+    "accuracy": 0.8449,
+    "f1_macro": 0.8431,
+    "precision_macro": 0.8437,
+    "recall_macro": 0.845,
+    "report": "              precision    recall  f1-score   support\n\n     Olumsuz       0.84      0.76      0.79      1600\n        Nötr       0.89      0.96      0.92      1599\n      Olumlu       0.81      0.82      0.81      1599\n\n    accuracy                           0.84      4798\n   macro avg       0.84      0.84      0.84      4798\nweighted avg       0.84      0.84      0.84      4798\n"
+  },
+  "XGBoost": {
+    "accuracy": 0.8531,
+    "f1_macro": 0.8511,
+    "precision_macro": 0.8519,
+    "recall_macro": 0.8531,
+    "report": "              precision    recall  f1-score   support\n\n     Olumsuz       0.84      0.78      0.81      1600\n        Nötr       0.87      0.97      0.92      1599\n      Olumlu       0.85      0.81      0.83      1599\n\n    accuracy                           0.85      4798\n   macro avg       0.85      0.85      0.85      4798\nweighted avg       0.85      0.85      0.85      4798\n"
+  },
+  "Bi-LSTM": {
+    "accuracy": 0.8404,
+    "f1_macro": 0.8395,
+    "precision_macro": 0.8428,
+    "recall_macro": 0.8404,
+    "report": "              precision    recall  f1-score   support\n\n     Olumsuz       0.85      0.74      0.79      1600\n        Nötr       0.91      0.93      0.92      1599\n      Olumlu       0.77      0.85      0.81      1599\n\n    accuracy                           0.84      4798\n   macro avg       0.84      0.84      0.84      4798\nweighted avg       0.84      0.84      0.84      4798\n"
+  },
+  "BERTurk": {
+    "accuracy": 0.9464,
+    "f1_macro": 0.9464,
+    "precision_macro": 0.9467,
+    "recall_macro": 0.9464,
+    "report": "              precision    recall  f1-score   support\n\n     Olumsuz       0.93      0.90      0.92      1600\n        Nötr       1.00      1.00      1.00      1599\n      Olumlu       0.91      0.94      0.92      1599\n\n    accuracy                           0.95      4798\n   macro avg       0.95      0.95      0.95      4798\nweighted avg       0.95      0.95      0.95      4798\n"
+  }
+}

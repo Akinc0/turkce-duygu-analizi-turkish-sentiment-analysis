@@ -1,0 +1,25 @@
+# --- Veri & klasik ML ---
+numpy
+pandas
+scikit-learn
+xgboost
+scipy
+# --- Veri indirme ---
+datasets
+huggingface_hub
+# --- Derin öğrenme (Apple Silicon MPS) ---
+torch
+transformers
+# --- Türkçe NLP (lemmatization) ---
+zemberek-python
+# --- XAI ---
+shap
+lime
+# --- Arayüz & görselleştirme ---
+streamlit
+matplotlib
+seaborn
+plotly
+# --- yardımcı ---
+tqdm
+joblib
